@@ -1,0 +1,3928 @@
+{
+  "train": [
+    {
+      "id": 93,
+      "file_name": "data/synthetic/images/patches_0023.png",
+      "mask_name": "data/synthetic/masks/patches_0023_mask.png",
+      "class_name": "patches",
+      "class_id": 2,
+      "bbox": [
+        77,
+        102,
+        123,
+        134
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 207,
+      "file_name": "data/synthetic/images/scratches_0032.png",
+      "mask_name": "data/synthetic/masks/scratches_0032_mask.png",
+      "class_name": "scratches",
+      "class_id": 5,
+      "bbox": [
+        23,
+        73,
+        126,
+        117
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 30,
+      "file_name": "data/synthetic/images/crazing_0030.png",
+      "mask_name": "data/synthetic/masks/crazing_0030_mask.png",
+      "class_name": "crazing",
+      "class_id": 0,
+      "bbox": [
+        123,
+        6,
+        200,
+        69
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 135,
+      "file_name": "data/synthetic/images/pitted_surface_0030.png",
+      "mask_name": "data/synthetic/masks/pitted_surface_0030_mask.png",
+      "class_name": "pitted_surface",
+      "class_id": 3,
+      "bbox": [
+        18,
+        38,
+        59,
+        108
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 48,
+      "file_name": "data/synthetic/images/inclusion_0013.png",
+      "mask_name": "data/synthetic/masks/inclusion_0013_mask.png",
+      "class_name": "inclusion",
+      "class_id": 1,
+      "bbox": [
+        66,
+        69,
+        92,
+        89
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 156,
+      "file_name": "data/synthetic/images/rolled-in_scale_0016.png",
+      "mask_name": "data/synthetic/masks/rolled-in_scale_0016_mask.png",
+      "class_name": "rolled-in_scale",
+      "class_id": 4,
+      "bbox": [
+        17,
+        27,
+        114,
+        35
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 26,
+      "file_name": "data/synthetic/images/crazing_0026.png",
+      "mask_name": "data/synthetic/masks/crazing_0026_mask.png",
+      "class_name": "crazing",
+      "class_id": 0,
+      "bbox": [
+        0,
+        29,
+        66,
+        106
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 241,
+      "file_name": "data/synthetic/images/normal_0031.png",
+      "mask_name": "data/synthetic/masks/normal_0031_mask.png",
+      "class_name": "normal",
+      "class_id": 6,
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 0
+    },
+    {
+      "id": 38,
+      "file_name": "data/synthetic/images/inclusion_0003.png",
+      "mask_name": "data/synthetic/masks/inclusion_0003_mask.png",
+      "class_name": "inclusion",
+      "class_id": 1,
+      "bbox": [
+        57,
+        96,
+        91,
+        128
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 111,
+      "file_name": "data/synthetic/images/pitted_surface_0006.png",
+      "mask_name": "data/synthetic/masks/pitted_surface_0006_mask.png",
+      "class_name": "pitted_surface",
+      "class_id": 3,
+      "bbox": [
+        79,
+        46,
+        146,
+        106
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 161,
+      "file_name": "data/synthetic/images/rolled-in_scale_0021.png",
+      "mask_name": "data/synthetic/masks/rolled-in_scale_0021_mask.png",
+      "class_name": "rolled-in_scale",
+      "class_id": 4,
+      "bbox": [
+        34,
+        51,
+        134,
+        61
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 137,
+      "file_name": "data/synthetic/images/pitted_surface_0032.png",
+      "mask_name": "data/synthetic/masks/pitted_surface_0032_mask.png",
+      "class_name": "pitted_surface",
+      "class_id": 3,
+      "bbox": [
+        48,
+        44,
+        115,
+        114
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 16,
+      "file_name": "data/synthetic/images/crazing_0016.png",
+      "mask_name": "data/synthetic/masks/crazing_0016_mask.png",
+      "class_name": "crazing",
+      "class_id": 0,
+      "bbox": [
+        10,
+        35,
+        82,
+        83
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 61,
+      "file_name": "data/synthetic/images/inclusion_0026.png",
+      "mask_name": "data/synthetic/masks/inclusion_0026_mask.png",
+      "class_name": "inclusion",
+      "class_id": 1,
+      "bbox": [
+        37,
+        51,
+        73,
+        77
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 159,
+      "file_name": "data/synthetic/images/rolled-in_scale_0019.png",
+      "mask_name": "data/synthetic/masks/rolled-in_scale_0019_mask.png",
+      "class_name": "rolled-in_scale",
+      "class_id": 4,
+      "bbox": [
+        17,
+        36,
+        123,
+        40
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 154,
+      "file_name": "data/synthetic/images/rolled-in_scale_0014.png",
+      "mask_name": "data/synthetic/masks/rolled-in_scale_0014_mask.png",
+      "class_name": "rolled-in_scale",
+      "class_id": 4,
+      "bbox": [
+        26,
+        55,
+        115,
+        63
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 173,
+      "file_name": "data/synthetic/images/rolled-in_scale_0033.png",
+      "mask_name": "data/synthetic/masks/rolled-in_scale_0033_mask.png",
+      "class_name": "rolled-in_scale",
+      "class_id": 4,
+      "bbox": [
+        28,
+        103,
+        147,
+        107
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 198,
+      "file_name": "data/synthetic/images/scratches_0023.png",
+      "mask_name": "data/synthetic/masks/scratches_0023_mask.png",
+      "class_name": "scratches",
+      "class_id": 5,
+      "bbox": [
+        80,
+        79,
+        180,
+        113
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 240,
+      "file_name": "data/synthetic/images/normal_0030.png",
+      "mask_name": "data/synthetic/masks/normal_0030_mask.png",
+      "class_name": "normal",
+      "class_id": 6,
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 0
+    },
+    {
+      "id": 0,
+      "file_name": "data/synthetic/images/crazing_0000.png",
+      "mask_name": "data/synthetic/masks/crazing_0000_mask.png",
+      "class_name": "crazing",
+      "class_id": 0,
+      "bbox": [
+        44,
+        0,
+        123,
+        78
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 177,
+      "file_name": "data/synthetic/images/scratches_0002.png",
+      "mask_name": "data/synthetic/masks/scratches_0002_mask.png",
+      "class_name": "scratches",
+      "class_id": 5,
+      "bbox": [
+        66,
+        140,
+        181,
+        187
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 72,
+      "file_name": "data/synthetic/images/patches_0002.png",
+      "mask_name": "data/synthetic/masks/patches_0002_mask.png",
+      "class_name": "patches",
+      "class_id": 2,
+      "bbox": [
+        96,
+        83,
+        142,
+        121
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 103,
+      "file_name": "data/synthetic/images/patches_0033.png",
+      "mask_name": "data/synthetic/masks/patches_0033_mask.png",
+      "class_name": "patches",
+      "class_id": 2,
+      "bbox": [
+        40,
+        91,
+        92,
+        119
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 59,
+      "file_name": "data/synthetic/images/inclusion_0024.png",
+      "mask_name": "data/synthetic/masks/inclusion_0024_mask.png",
+      "class_name": "inclusion",
+      "class_id": 1,
+      "bbox": [
+        73,
+        62,
+        95,
+        94
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 74,
+      "file_name": "data/synthetic/images/patches_0004.png",
+      "mask_name": "data/synthetic/masks/patches_0004_mask.png",
+      "class_name": "patches",
+      "class_id": 2,
+      "bbox": [
+        81,
+        137,
+        123,
+        173
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 36,
+      "file_name": "data/synthetic/images/inclusion_0001.png",
+      "mask_name": "data/synthetic/masks/inclusion_0001_mask.png",
+      "class_name": "inclusion",
+      "class_id": 1,
+      "bbox": [
+        104,
+        99,
+        124,
+        129
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 125,
+      "file_name": "data/synthetic/images/pitted_surface_0020.png",
+      "mask_name": "data/synthetic/masks/pitted_surface_0020_mask.png",
+      "class_name": "pitted_surface",
+      "class_id": 3,
+      "bbox": [
+        103,
+        119,
+        153,
+        162
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 104,
+      "file_name": "data/synthetic/images/patches_0034.png",
+      "mask_name": "data/synthetic/masks/patches_0034_mask.png",
+      "class_name": "patches",
+      "class_id": 2,
+      "bbox": [
+        88,
+        122,
+        132,
+        158
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 203,
+      "file_name": "data/synthetic/images/scratches_0028.png",
+      "mask_name": "data/synthetic/masks/scratches_0028_mask.png",
+      "class_name": "scratches",
+      "class_id": 5,
+      "bbox": [
+        56,
+        13,
+        167,
+        25
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 88,
+      "file_name": "data/synthetic/images/patches_0018.png",
+      "mask_name": "data/synthetic/masks/patches_0018_mask.png",
+      "class_name": "patches",
+      "class_id": 2,
+      "bbox": [
+        27,
+        24,
+        71,
+        66
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 112,
+      "file_name": "data/synthetic/images/pitted_surface_0007.png",
+      "mask_name": "data/synthetic/masks/pitted_surface_0007_mask.png",
+      "class_name": "pitted_surface",
+      "class_id": 3,
+      "bbox": [
+        83,
+        37,
+        149,
+        82
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 227,
+      "file_name": "data/synthetic/images/normal_0017.png",
+      "mask_name": "data/synthetic/masks/normal_0017_mask.png",
+      "class_name": "normal",
+      "class_id": 6,
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 0
+    },
+    {
+      "id": 47,
+      "file_name": "data/synthetic/images/inclusion_0012.png",
+      "mask_name": "data/synthetic/masks/inclusion_0012_mask.png",
+      "class_name": "inclusion",
+      "class_id": 1,
+      "bbox": [
+        129,
+        90,
+        171,
+        102
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 163,
+      "file_name": "data/synthetic/images/rolled-in_scale_0023.png",
+      "mask_name": "data/synthetic/masks/rolled-in_scale_0023_mask.png",
+      "class_name": "rolled-in_scale",
+      "class_id": 4,
+      "bbox": [
+        38,
+        91,
+        122,
+        101
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 239,
+      "file_name": "data/synthetic/images/normal_0029.png",
+      "mask_name": "data/synthetic/masks/normal_0029_mask.png",
+      "class_name": "normal",
+      "class_id": 6,
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 0
+    },
+    {
+      "id": 223,
+      "file_name": "data/synthetic/images/normal_0013.png",
+      "mask_name": "data/synthetic/masks/normal_0013_mask.png",
+      "class_name": "normal",
+      "class_id": 6,
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 0
+    },
+    {
+      "id": 170,
+      "file_name": "data/synthetic/images/rolled-in_scale_0030.png",
+      "mask_name": "data/synthetic/masks/rolled-in_scale_0030_mask.png",
+      "class_name": "rolled-in_scale",
+      "class_id": 4,
+      "bbox": [
+        39,
+        102,
+        137,
+        108
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 175,
+      "file_name": "data/synthetic/images/scratches_0000.png",
+      "mask_name": "data/synthetic/masks/scratches_0000_mask.png",
+      "class_name": "scratches",
+      "class_id": 5,
+      "bbox": [
+        53,
+        92,
+        178,
+        166
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 18,
+      "file_name": "data/synthetic/images/crazing_0018.png",
+      "mask_name": "data/synthetic/masks/crazing_0018_mask.png",
+      "class_name": "crazing",
+      "class_id": 0,
+      "bbox": [
+        36,
+        99,
+        116,
+        200
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 94,
+      "file_name": "data/synthetic/images/patches_0024.png",
+      "mask_name": "data/synthetic/masks/patches_0024_mask.png",
+      "class_name": "patches",
+      "class_id": 2,
+      "bbox": [
+        93,
+        50,
+        141,
+        88
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 24,
+      "file_name": "data/synthetic/images/crazing_0024.png",
+      "mask_name": "data/synthetic/masks/crazing_0024_mask.png",
+      "class_name": "crazing",
+      "class_id": 0,
+      "bbox": [
+        38,
+        58,
+        114,
+        138
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 244,
+      "file_name": "data/synthetic/images/normal_0034.png",
+      "mask_name": "data/synthetic/masks/normal_0034_mask.png",
+      "class_name": "normal",
+      "class_id": 6,
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 0
+    },
+    {
+      "id": 28,
+      "file_name": "data/synthetic/images/crazing_0028.png",
+      "mask_name": "data/synthetic/masks/crazing_0028_mask.png",
+      "class_name": "crazing",
+      "class_id": 0,
+      "bbox": [
+        12,
+        29,
+        78,
+        105
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 100,
+      "file_name": "data/synthetic/images/patches_0030.png",
+      "mask_name": "data/synthetic/masks/patches_0030_mask.png",
+      "class_name": "patches",
+      "class_id": 2,
+      "bbox": [
+        121,
+        53,
+        163,
+        81
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 49,
+      "file_name": "data/synthetic/images/inclusion_0014.png",
+      "mask_name": "data/synthetic/masks/inclusion_0014_mask.png",
+      "class_name": "inclusion",
+      "class_id": 1,
+      "bbox": [
+        50,
+        44,
+        90,
+        78
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 195,
+      "file_name": "data/synthetic/images/scratches_0020.png",
+      "mask_name": "data/synthetic/masks/scratches_0020_mask.png",
+      "class_name": "scratches",
+      "class_id": 5,
+      "bbox": [
+        39,
+        38,
+        125,
+        84
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 97,
+      "file_name": "data/synthetic/images/patches_0027.png",
+      "mask_name": "data/synthetic/masks/patches_0027_mask.png",
+      "class_name": "patches",
+      "class_id": 2,
+      "bbox": [
+        42,
+        121,
+        88,
+        141
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 229,
+      "file_name": "data/synthetic/images/normal_0019.png",
+      "mask_name": "data/synthetic/masks/normal_0019_mask.png",
+      "class_name": "normal",
+      "class_id": 6,
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 0
+    },
+    {
+      "id": 78,
+      "file_name": "data/synthetic/images/patches_0008.png",
+      "mask_name": "data/synthetic/masks/patches_0008_mask.png",
+      "class_name": "patches",
+      "class_id": 2,
+      "bbox": [
+        44,
+        99,
+        84,
+        143
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 81,
+      "file_name": "data/synthetic/images/patches_0011.png",
+      "mask_name": "data/synthetic/masks/patches_0011_mask.png",
+      "class_name": "patches",
+      "class_id": 2,
+      "bbox": [
+        121,
+        105,
+        161,
+        137
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 150,
+      "file_name": "data/synthetic/images/rolled-in_scale_0010.png",
+      "mask_name": "data/synthetic/masks/rolled-in_scale_0010_mask.png",
+      "class_name": "rolled-in_scale",
+      "class_id": 4,
+      "bbox": [
+        15,
+        129,
+        102,
+        135
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 160,
+      "file_name": "data/synthetic/images/rolled-in_scale_0020.png",
+      "mask_name": "data/synthetic/masks/rolled-in_scale_0020_mask.png",
+      "class_name": "rolled-in_scale",
+      "class_id": 4,
+      "bbox": [
+        28,
+        41,
+        138,
+        49
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 113,
+      "file_name": "data/synthetic/images/pitted_surface_0008.png",
+      "mask_name": "data/synthetic/masks/pitted_surface_0008_mask.png",
+      "class_name": "pitted_surface",
+      "class_id": 3,
+      "bbox": [
+        28,
+        109,
+        105,
+        193
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 10,
+      "file_name": "data/synthetic/images/crazing_0010.png",
+      "mask_name": "data/synthetic/masks/crazing_0010_mask.png",
+      "class_name": "crazing",
+      "class_id": 0,
+      "bbox": [
+        42,
+        18,
+        147,
+        93
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 141,
+      "file_name": "data/synthetic/images/rolled-in_scale_0001.png",
+      "mask_name": "data/synthetic/masks/rolled-in_scale_0001_mask.png",
+      "class_name": "rolled-in_scale",
+      "class_id": 4,
+      "bbox": [
+        15,
+        129,
+        117,
+        139
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 176,
+      "file_name": "data/synthetic/images/scratches_0001.png",
+      "mask_name": "data/synthetic/masks/scratches_0001_mask.png",
+      "class_name": "scratches",
+      "class_id": 5,
+      "bbox": [
+        53,
+        13,
+        139,
+        27
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 55,
+      "file_name": "data/synthetic/images/inclusion_0020.png",
+      "mask_name": "data/synthetic/masks/inclusion_0020_mask.png",
+      "class_name": "inclusion",
+      "class_id": 1,
+      "bbox": [
+        51,
+        86,
+        87,
+        110
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 228,
+      "file_name": "data/synthetic/images/normal_0018.png",
+      "mask_name": "data/synthetic/masks/normal_0018_mask.png",
+      "class_name": "normal",
+      "class_id": 6,
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 0
+    },
+    {
+      "id": 34,
+      "file_name": "data/synthetic/images/crazing_0034.png",
+      "mask_name": "data/synthetic/masks/crazing_0034_mask.png",
+      "class_name": "crazing",
+      "class_id": 0,
+      "bbox": [
+        124,
+        128,
+        186,
+        194
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 25,
+      "file_name": "data/synthetic/images/crazing_0025.png",
+      "mask_name": "data/synthetic/masks/crazing_0025_mask.png",
+      "class_name": "crazing",
+      "class_id": 0,
+      "bbox": [
+        47,
+        18,
+        142,
+        136
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 86,
+      "file_name": "data/synthetic/images/patches_0016.png",
+      "mask_name": "data/synthetic/masks/patches_0016_mask.png",
+      "class_name": "patches",
+      "class_id": 2,
+      "bbox": [
+        115,
+        26,
+        157,
+        74
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 20,
+      "file_name": "data/synthetic/images/crazing_0020.png",
+      "mask_name": "data/synthetic/masks/crazing_0020_mask.png",
+      "class_name": "crazing",
+      "class_id": 0,
+      "bbox": [
+        0,
+        0,
+        114,
+        89
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 181,
+      "file_name": "data/synthetic/images/scratches_0006.png",
+      "mask_name": "data/synthetic/masks/scratches_0006_mask.png",
+      "class_name": "scratches",
+      "class_id": 5,
+      "bbox": [
+        56,
+        56,
+        114,
+        82
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 153,
+      "file_name": "data/synthetic/images/rolled-in_scale_0013.png",
+      "mask_name": "data/synthetic/masks/rolled-in_scale_0013_mask.png",
+      "class_name": "rolled-in_scale",
+      "class_id": 4,
+      "bbox": [
+        29,
+        123,
+        114,
+        133
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 196,
+      "file_name": "data/synthetic/images/scratches_0021.png",
+      "mask_name": "data/synthetic/masks/scratches_0021_mask.png",
+      "class_name": "scratches",
+      "class_id": 5,
+      "bbox": [
+        54,
+        165,
+        158,
+        187
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 187,
+      "file_name": "data/synthetic/images/scratches_0012.png",
+      "mask_name": "data/synthetic/masks/scratches_0012_mask.png",
+      "class_name": "scratches",
+      "class_id": 5,
+      "bbox": [
+        71,
+        14,
+        121,
+        51
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 162,
+      "file_name": "data/synthetic/images/rolled-in_scale_0022.png",
+      "mask_name": "data/synthetic/masks/rolled-in_scale_0022_mask.png",
+      "class_name": "rolled-in_scale",
+      "class_id": 4,
+      "bbox": [
+        18,
+        110,
+        156,
+        120
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 109,
+      "file_name": "data/synthetic/images/pitted_surface_0004.png",
+      "mask_name": "data/synthetic/masks/pitted_surface_0004_mask.png",
+      "class_name": "pitted_surface",
+      "class_id": 3,
+      "bbox": [
+        94,
+        1,
+        195,
+        90
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 194,
+      "file_name": "data/synthetic/images/scratches_0019.png",
+      "mask_name": "data/synthetic/masks/scratches_0019_mask.png",
+      "class_name": "scratches",
+      "class_id": 5,
+      "bbox": [
+        18,
+        106,
+        123,
+        152
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 105,
+      "file_name": "data/synthetic/images/pitted_surface_0000.png",
+      "mask_name": "data/synthetic/masks/pitted_surface_0000_mask.png",
+      "class_name": "pitted_surface",
+      "class_id": 3,
+      "bbox": [
+        66,
+        121,
+        114,
+        183
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 232,
+      "file_name": "data/synthetic/images/normal_0022.png",
+      "mask_name": "data/synthetic/masks/normal_0022_mask.png",
+      "class_name": "normal",
+      "class_id": 6,
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 0
+    },
+    {
+      "id": 219,
+      "file_name": "data/synthetic/images/normal_0009.png",
+      "mask_name": "data/synthetic/masks/normal_0009_mask.png",
+      "class_name": "normal",
+      "class_id": 6,
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 0
+    },
+    {
+      "id": 208,
+      "file_name": "data/synthetic/images/scratches_0033.png",
+      "mask_name": "data/synthetic/masks/scratches_0033_mask.png",
+      "class_name": "scratches",
+      "class_id": 5,
+      "bbox": [
+        70,
+        104,
+        124,
+        135
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 107,
+      "file_name": "data/synthetic/images/pitted_surface_0002.png",
+      "mask_name": "data/synthetic/masks/pitted_surface_0002_mask.png",
+      "class_name": "pitted_surface",
+      "class_id": 3,
+      "bbox": [
+        104,
+        29,
+        165,
+        72
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 171,
+      "file_name": "data/synthetic/images/rolled-in_scale_0031.png",
+      "mask_name": "data/synthetic/masks/rolled-in_scale_0031_mask.png",
+      "class_name": "rolled-in_scale",
+      "class_id": 4,
+      "bbox": [
+        28,
+        39,
+        129,
+        43
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 67,
+      "file_name": "data/synthetic/images/inclusion_0032.png",
+      "mask_name": "data/synthetic/masks/inclusion_0032_mask.png",
+      "class_name": "inclusion",
+      "class_id": 1,
+      "bbox": [
+        73,
+        28,
+        103,
+        46
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 62,
+      "file_name": "data/synthetic/images/inclusion_0027.png",
+      "mask_name": "data/synthetic/masks/inclusion_0027_mask.png",
+      "class_name": "inclusion",
+      "class_id": 1,
+      "bbox": [
+        18,
+        128,
+        54,
+        154
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 222,
+      "file_name": "data/synthetic/images/normal_0012.png",
+      "mask_name": "data/synthetic/masks/normal_0012_mask.png",
+      "class_name": "normal",
+      "class_id": 6,
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 0
+    },
+    {
+      "id": 9,
+      "file_name": "data/synthetic/images/crazing_0009.png",
+      "mask_name": "data/synthetic/masks/crazing_0009_mask.png",
+      "class_name": "crazing",
+      "class_id": 0,
+      "bbox": [
+        0,
+        0,
+        65,
+        51
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 98,
+      "file_name": "data/synthetic/images/patches_0028.png",
+      "mask_name": "data/synthetic/masks/patches_0028_mask.png",
+      "class_name": "patches",
+      "class_id": 2,
+      "bbox": [
+        84,
+        58,
+        122,
+        80
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 65,
+      "file_name": "data/synthetic/images/inclusion_0030.png",
+      "mask_name": "data/synthetic/masks/inclusion_0030_mask.png",
+      "class_name": "inclusion",
+      "class_id": 1,
+      "bbox": [
+        58,
+        86,
+        74,
+        112
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 202,
+      "file_name": "data/synthetic/images/scratches_0027.png",
+      "mask_name": "data/synthetic/masks/scratches_0027_mask.png",
+      "class_name": "scratches",
+      "class_id": 5,
+      "bbox": [
+        45,
+        22,
+        136,
+        93
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 23,
+      "file_name": "data/synthetic/images/crazing_0023.png",
+      "mask_name": "data/synthetic/masks/crazing_0023_mask.png",
+      "class_name": "crazing",
+      "class_id": 0,
+      "bbox": [
+        78,
+        99,
+        162,
+        160
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 6,
+      "file_name": "data/synthetic/images/crazing_0006.png",
+      "mask_name": "data/synthetic/masks/crazing_0006_mask.png",
+      "class_name": "crazing",
+      "class_id": 0,
+      "bbox": [
+        81,
+        61,
+        151,
+        138
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 95,
+      "file_name": "data/synthetic/images/patches_0025.png",
+      "mask_name": "data/synthetic/masks/patches_0025_mask.png",
+      "class_name": "patches",
+      "class_id": 2,
+      "bbox": [
+        59,
+        78,
+        107,
+        124
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 77,
+      "file_name": "data/synthetic/images/patches_0007.png",
+      "mask_name": "data/synthetic/masks/patches_0007_mask.png",
+      "class_name": "patches",
+      "class_id": 2,
+      "bbox": [
+        128,
+        90,
+        178,
+        114
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 158,
+      "file_name": "data/synthetic/images/rolled-in_scale_0018.png",
+      "mask_name": "data/synthetic/masks/rolled-in_scale_0018_mask.png",
+      "class_name": "rolled-in_scale",
+      "class_id": 4,
+      "bbox": [
+        38,
+        30,
+        162,
+        40
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 85,
+      "file_name": "data/synthetic/images/patches_0015.png",
+      "mask_name": "data/synthetic/masks/patches_0015_mask.png",
+      "class_name": "patches",
+      "class_id": 2,
+      "bbox": [
+        44,
+        72,
+        96,
+        92
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 184,
+      "file_name": "data/synthetic/images/scratches_0009.png",
+      "mask_name": "data/synthetic/masks/scratches_0009_mask.png",
+      "class_name": "scratches",
+      "class_id": 5,
+      "bbox": [
+        83,
+        42,
+        120,
+        72
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 120,
+      "file_name": "data/synthetic/images/pitted_surface_0015.png",
+      "mask_name": "data/synthetic/masks/pitted_surface_0015_mask.png",
+      "class_name": "pitted_surface",
+      "class_id": 3,
+      "bbox": [
+        42,
+        116,
+        78,
+        166
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 238,
+      "file_name": "data/synthetic/images/normal_0028.png",
+      "mask_name": "data/synthetic/masks/normal_0028_mask.png",
+      "class_name": "normal",
+      "class_id": 6,
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 0
+    },
+    {
+      "id": 3,
+      "file_name": "data/synthetic/images/crazing_0003.png",
+      "mask_name": "data/synthetic/masks/crazing_0003_mask.png",
+      "class_name": "crazing",
+      "class_id": 0,
+      "bbox": [
+        115,
+        24,
+        164,
+        100
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 43,
+      "file_name": "data/synthetic/images/inclusion_0008.png",
+      "mask_name": "data/synthetic/masks/inclusion_0008_mask.png",
+      "class_name": "inclusion",
+      "class_id": 1,
+      "bbox": [
+        19,
+        108,
+        59,
+        136
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 169,
+      "file_name": "data/synthetic/images/rolled-in_scale_0029.png",
+      "mask_name": "data/synthetic/masks/rolled-in_scale_0029_mask.png",
+      "class_name": "rolled-in_scale",
+      "class_id": 4,
+      "bbox": [
+        36,
+        47,
+        161,
+        53
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 212,
+      "file_name": "data/synthetic/images/normal_0002.png",
+      "mask_name": "data/synthetic/masks/normal_0002_mask.png",
+      "class_name": "normal",
+      "class_id": 6,
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 0
+    },
+    {
+      "id": 243,
+      "file_name": "data/synthetic/images/normal_0033.png",
+      "mask_name": "data/synthetic/masks/normal_0033_mask.png",
+      "class_name": "normal",
+      "class_id": 6,
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 0
+    },
+    {
+      "id": 214,
+      "file_name": "data/synthetic/images/normal_0004.png",
+      "mask_name": "data/synthetic/masks/normal_0004_mask.png",
+      "class_name": "normal",
+      "class_id": 6,
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 0
+    },
+    {
+      "id": 76,
+      "file_name": "data/synthetic/images/patches_0006.png",
+      "mask_name": "data/synthetic/masks/patches_0006_mask.png",
+      "class_name": "patches",
+      "class_id": 2,
+      "bbox": [
+        125,
+        42,
+        149,
+        82
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 73,
+      "file_name": "data/synthetic/images/patches_0003.png",
+      "mask_name": "data/synthetic/masks/patches_0003_mask.png",
+      "class_name": "patches",
+      "class_id": 2,
+      "bbox": [
+        78,
+        66,
+        128,
+        92
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 139,
+      "file_name": "data/synthetic/images/pitted_surface_0034.png",
+      "mask_name": "data/synthetic/masks/pitted_surface_0034_mask.png",
+      "class_name": "pitted_surface",
+      "class_id": 3,
+      "bbox": [
+        51,
+        121,
+        136,
+        189
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 221,
+      "file_name": "data/synthetic/images/normal_0011.png",
+      "mask_name": "data/synthetic/masks/normal_0011_mask.png",
+      "class_name": "normal",
+      "class_id": 6,
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 0
+    },
+    {
+      "id": 5,
+      "file_name": "data/synthetic/images/crazing_0005.png",
+      "mask_name": "data/synthetic/masks/crazing_0005_mask.png",
+      "class_name": "crazing",
+      "class_id": 0,
+      "bbox": [
+        110,
+        117,
+        175,
+        194
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 82,
+      "file_name": "data/synthetic/images/patches_0012.png",
+      "mask_name": "data/synthetic/masks/patches_0012_mask.png",
+      "class_name": "patches",
+      "class_id": 2,
+      "bbox": [
+        82,
+        63,
+        132,
+        83
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 22,
+      "file_name": "data/synthetic/images/crazing_0022.png",
+      "mask_name": "data/synthetic/masks/crazing_0022_mask.png",
+      "class_name": "crazing",
+      "class_id": 0,
+      "bbox": [
+        78,
+        104,
+        167,
+        169
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 79,
+      "file_name": "data/synthetic/images/patches_0009.png",
+      "mask_name": "data/synthetic/masks/patches_0009_mask.png",
+      "class_name": "patches",
+      "class_id": 2,
+      "bbox": [
+        70,
+        29,
+        94,
+        73
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 213,
+      "file_name": "data/synthetic/images/normal_0003.png",
+      "mask_name": "data/synthetic/masks/normal_0003_mask.png",
+      "class_name": "normal",
+      "class_id": 6,
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 0
+    },
+    {
+      "id": 201,
+      "file_name": "data/synthetic/images/scratches_0026.png",
+      "mask_name": "data/synthetic/masks/scratches_0026_mask.png",
+      "class_name": "scratches",
+      "class_id": 5,
+      "bbox": [
+        68,
+        152,
+        137,
+        177
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 233,
+      "file_name": "data/synthetic/images/normal_0023.png",
+      "mask_name": "data/synthetic/masks/normal_0023_mask.png",
+      "class_name": "normal",
+      "class_id": 6,
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 0
+    },
+    {
+      "id": 197,
+      "file_name": "data/synthetic/images/scratches_0022.png",
+      "mask_name": "data/synthetic/masks/scratches_0022_mask.png",
+      "class_name": "scratches",
+      "class_id": 5,
+      "bbox": [
+        52,
+        145,
+        121,
+        175
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 108,
+      "file_name": "data/synthetic/images/pitted_surface_0003.png",
+      "mask_name": "data/synthetic/masks/pitted_surface_0003_mask.png",
+      "class_name": "pitted_surface",
+      "class_id": 3,
+      "bbox": [
+        82,
+        90,
+        126,
+        172
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 166,
+      "file_name": "data/synthetic/images/rolled-in_scale_0026.png",
+      "mask_name": "data/synthetic/masks/rolled-in_scale_0026_mask.png",
+      "class_name": "rolled-in_scale",
+      "class_id": 4,
+      "bbox": [
+        27,
+        31,
+        164,
+        39
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 133,
+      "file_name": "data/synthetic/images/pitted_surface_0028.png",
+      "mask_name": "data/synthetic/masks/pitted_surface_0028_mask.png",
+      "class_name": "pitted_surface",
+      "class_id": 3,
+      "bbox": [
+        81,
+        58,
+        124,
+        110
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 52,
+      "file_name": "data/synthetic/images/inclusion_0017.png",
+      "mask_name": "data/synthetic/masks/inclusion_0017_mask.png",
+      "class_name": "inclusion",
+      "class_id": 1,
+      "bbox": [
+        102,
+        92,
+        118,
+        104
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 54,
+      "file_name": "data/synthetic/images/inclusion_0019.png",
+      "mask_name": "data/synthetic/masks/inclusion_0019_mask.png",
+      "class_name": "inclusion",
+      "class_id": 1,
+      "bbox": [
+        26,
+        52,
+        52,
+        86
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 179,
+      "file_name": "data/synthetic/images/scratches_0004.png",
+      "mask_name": "data/synthetic/masks/scratches_0004_mask.png",
+      "class_name": "scratches",
+      "class_id": 5,
+      "bbox": [
+        75,
+        28,
+        104,
+        36
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 116,
+      "file_name": "data/synthetic/images/pitted_surface_0011.png",
+      "mask_name": "data/synthetic/masks/pitted_surface_0011_mask.png",
+      "class_name": "pitted_surface",
+      "class_id": 3,
+      "bbox": [
+        46,
+        11,
+        114,
+        102
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 234,
+      "file_name": "data/synthetic/images/normal_0024.png",
+      "mask_name": "data/synthetic/masks/normal_0024_mask.png",
+      "class_name": "normal",
+      "class_id": 6,
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 0
+    },
+    {
+      "id": 199,
+      "file_name": "data/synthetic/images/scratches_0024.png",
+      "mask_name": "data/synthetic/masks/scratches_0024_mask.png",
+      "class_name": "scratches",
+      "class_id": 5,
+      "bbox": [
+        66,
+        128,
+        124,
+        156
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 27,
+      "file_name": "data/synthetic/images/crazing_0027.png",
+      "mask_name": "data/synthetic/masks/crazing_0027_mask.png",
+      "class_name": "crazing",
+      "class_id": 0,
+      "bbox": [
+        120,
+        97,
+        169,
+        161
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 130,
+      "file_name": "data/synthetic/images/pitted_surface_0025.png",
+      "mask_name": "data/synthetic/masks/pitted_surface_0025_mask.png",
+      "class_name": "pitted_surface",
+      "class_id": 3,
+      "bbox": [
+        102,
+        93,
+        191,
+        154
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 15,
+      "file_name": "data/synthetic/images/crazing_0015.png",
+      "mask_name": "data/synthetic/masks/crazing_0015_mask.png",
+      "class_name": "crazing",
+      "class_id": 0,
+      "bbox": [
+        87,
+        80,
+        177,
+        153
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 57,
+      "file_name": "data/synthetic/images/inclusion_0022.png",
+      "mask_name": "data/synthetic/masks/inclusion_0022_mask.png",
+      "class_name": "inclusion",
+      "class_id": 1,
+      "bbox": [
+        145,
+        104,
+        163,
+        138
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 182,
+      "file_name": "data/synthetic/images/scratches_0007.png",
+      "mask_name": "data/synthetic/masks/scratches_0007_mask.png",
+      "class_name": "scratches",
+      "class_id": 5,
+      "bbox": [
+        86,
+        13,
+        118,
+        27
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 192,
+      "file_name": "data/synthetic/images/scratches_0017.png",
+      "mask_name": "data/synthetic/masks/scratches_0017_mask.png",
+      "class_name": "scratches",
+      "class_id": 5,
+      "bbox": [
+        14,
+        34,
+        185,
+        123
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 84,
+      "file_name": "data/synthetic/images/patches_0014.png",
+      "mask_name": "data/synthetic/masks/patches_0014_mask.png",
+      "class_name": "patches",
+      "class_id": 2,
+      "bbox": [
+        98,
+        99,
+        140,
+        137
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 19,
+      "file_name": "data/synthetic/images/crazing_0019.png",
+      "mask_name": "data/synthetic/masks/crazing_0019_mask.png",
+      "class_name": "crazing",
+      "class_id": 0,
+      "bbox": [
+        0,
+        132,
+        63,
+        200
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 45,
+      "file_name": "data/synthetic/images/inclusion_0010.png",
+      "mask_name": "data/synthetic/masks/inclusion_0010_mask.png",
+      "class_name": "inclusion",
+      "class_id": 1,
+      "bbox": [
+        56,
+        111,
+        86,
+        135
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 210,
+      "file_name": "data/synthetic/images/normal_0000.png",
+      "mask_name": "data/synthetic/masks/normal_0000_mask.png",
+      "class_name": "normal",
+      "class_id": 6,
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 0
+    },
+    {
+      "id": 29,
+      "file_name": "data/synthetic/images/crazing_0029.png",
+      "mask_name": "data/synthetic/masks/crazing_0029_mask.png",
+      "class_name": "crazing",
+      "class_id": 0,
+      "bbox": [
+        110,
+        84,
+        175,
+        155
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 138,
+      "file_name": "data/synthetic/images/pitted_surface_0033.png",
+      "mask_name": "data/synthetic/masks/pitted_surface_0033_mask.png",
+      "class_name": "pitted_surface",
+      "class_id": 3,
+      "bbox": [
+        91,
+        43,
+        146,
+        97
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 183,
+      "file_name": "data/synthetic/images/scratches_0008.png",
+      "mask_name": "data/synthetic/masks/scratches_0008_mask.png",
+      "class_name": "scratches",
+      "class_id": 5,
+      "bbox": [
+        66,
+        150,
+        148,
+        187
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 235,
+      "file_name": "data/synthetic/images/normal_0025.png",
+      "mask_name": "data/synthetic/masks/normal_0025_mask.png",
+      "class_name": "normal",
+      "class_id": 6,
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 0
+    },
+    {
+      "id": 56,
+      "file_name": "data/synthetic/images/inclusion_0021.png",
+      "mask_name": "data/synthetic/masks/inclusion_0021_mask.png",
+      "class_name": "inclusion",
+      "class_id": 1,
+      "bbox": [
+        54,
+        133,
+        80,
+        149
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 40,
+      "file_name": "data/synthetic/images/inclusion_0005.png",
+      "mask_name": "data/synthetic/masks/inclusion_0005_mask.png",
+      "class_name": "inclusion",
+      "class_id": 1,
+      "bbox": [
+        118,
+        48,
+        158,
+        80
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 17,
+      "file_name": "data/synthetic/images/crazing_0017.png",
+      "mask_name": "data/synthetic/masks/crazing_0017_mask.png",
+      "class_name": "crazing",
+      "class_id": 0,
+      "bbox": [
+        16,
+        11,
+        111,
+        124
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 69,
+      "file_name": "data/synthetic/images/inclusion_0034.png",
+      "mask_name": "data/synthetic/masks/inclusion_0034_mask.png",
+      "class_name": "inclusion",
+      "class_id": 1,
+      "bbox": [
+        115,
+        131,
+        143,
+        157
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 123,
+      "file_name": "data/synthetic/images/pitted_surface_0018.png",
+      "mask_name": "data/synthetic/masks/pitted_surface_0018_mask.png",
+      "class_name": "pitted_surface",
+      "class_id": 3,
+      "bbox": [
+        74,
+        29,
+        161,
+        108
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 149,
+      "file_name": "data/synthetic/images/rolled-in_scale_0009.png",
+      "mask_name": "data/synthetic/masks/rolled-in_scale_0009_mask.png",
+      "class_name": "rolled-in_scale",
+      "class_id": 4,
+      "bbox": [
+        34,
+        62,
+        150,
+        66
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 145,
+      "file_name": "data/synthetic/images/rolled-in_scale_0005.png",
+      "mask_name": "data/synthetic/masks/rolled-in_scale_0005_mask.png",
+      "class_name": "rolled-in_scale",
+      "class_id": 4,
+      "bbox": [
+        32,
+        31,
+        146,
+        39
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 180,
+      "file_name": "data/synthetic/images/scratches_0005.png",
+      "mask_name": "data/synthetic/masks/scratches_0005_mask.png",
+      "class_name": "scratches",
+      "class_id": 5,
+      "bbox": [
+        62,
+        53,
+        160,
+        88
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 31,
+      "file_name": "data/synthetic/images/crazing_0031.png",
+      "mask_name": "data/synthetic/masks/crazing_0031_mask.png",
+      "class_name": "crazing",
+      "class_id": 0,
+      "bbox": [
+        23,
+        52,
+        82,
+        100
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 216,
+      "file_name": "data/synthetic/images/normal_0006.png",
+      "mask_name": "data/synthetic/masks/normal_0006_mask.png",
+      "class_name": "normal",
+      "class_id": 6,
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 0
+    },
+    {
+      "id": 71,
+      "file_name": "data/synthetic/images/patches_0001.png",
+      "mask_name": "data/synthetic/masks/patches_0001_mask.png",
+      "class_name": "patches",
+      "class_id": 2,
+      "bbox": [
+        67,
+        87,
+        115,
+        113
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 155,
+      "file_name": "data/synthetic/images/rolled-in_scale_0015.png",
+      "mask_name": "data/synthetic/masks/rolled-in_scale_0015_mask.png",
+      "class_name": "rolled-in_scale",
+      "class_id": 4,
+      "bbox": [
+        28,
+        87,
+        164,
+        95
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 129,
+      "file_name": "data/synthetic/images/pitted_surface_0024.png",
+      "mask_name": "data/synthetic/masks/pitted_surface_0024_mask.png",
+      "class_name": "pitted_surface",
+      "class_id": 3,
+      "bbox": [
+        122,
+        109,
+        176,
+        176
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 132,
+      "file_name": "data/synthetic/images/pitted_surface_0027.png",
+      "mask_name": "data/synthetic/masks/pitted_surface_0027_mask.png",
+      "class_name": "pitted_surface",
+      "class_id": 3,
+      "bbox": [
+        39,
+        31,
+        93,
+        99
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 83,
+      "file_name": "data/synthetic/images/patches_0013.png",
+      "mask_name": "data/synthetic/masks/patches_0013_mask.png",
+      "class_name": "patches",
+      "class_id": 2,
+      "bbox": [
+        116,
+        65,
+        140,
+        93
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 42,
+      "file_name": "data/synthetic/images/inclusion_0007.png",
+      "mask_name": "data/synthetic/masks/inclusion_0007_mask.png",
+      "class_name": "inclusion",
+      "class_id": 1,
+      "bbox": [
+        43,
+        144,
+        71,
+        178
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 7,
+      "file_name": "data/synthetic/images/crazing_0007.png",
+      "mask_name": "data/synthetic/masks/crazing_0007_mask.png",
+      "class_name": "crazing",
+      "class_id": 0,
+      "bbox": [
+        36,
+        110,
+        117,
+        175
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 220,
+      "file_name": "data/synthetic/images/normal_0010.png",
+      "mask_name": "data/synthetic/masks/normal_0010_mask.png",
+      "class_name": "normal",
+      "class_id": 6,
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 0
+    },
+    {
+      "id": 148,
+      "file_name": "data/synthetic/images/rolled-in_scale_0008.png",
+      "mask_name": "data/synthetic/masks/rolled-in_scale_0008_mask.png",
+      "class_name": "rolled-in_scale",
+      "class_id": 4,
+      "bbox": [
+        29,
+        81,
+        145,
+        89
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 189,
+      "file_name": "data/synthetic/images/scratches_0014.png",
+      "mask_name": "data/synthetic/masks/scratches_0014_mask.png",
+      "class_name": "scratches",
+      "class_id": 5,
+      "bbox": [
+        45,
+        28,
+        183,
+        132
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 63,
+      "file_name": "data/synthetic/images/inclusion_0028.png",
+      "mask_name": "data/synthetic/masks/inclusion_0028_mask.png",
+      "class_name": "inclusion",
+      "class_id": 1,
+      "bbox": [
+        126,
+        146,
+        154,
+        174
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 124,
+      "file_name": "data/synthetic/images/pitted_surface_0019.png",
+      "mask_name": "data/synthetic/masks/pitted_surface_0019_mask.png",
+      "class_name": "pitted_surface",
+      "class_id": 3,
+      "bbox": [
+        41,
+        62,
+        124,
+        143
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 89,
+      "file_name": "data/synthetic/images/patches_0019.png",
+      "mask_name": "data/synthetic/masks/patches_0019_mask.png",
+      "class_name": "patches",
+      "class_id": 2,
+      "bbox": [
+        19,
+        74,
+        63,
+        102
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 147,
+      "file_name": "data/synthetic/images/rolled-in_scale_0007.png",
+      "mask_name": "data/synthetic/masks/rolled-in_scale_0007_mask.png",
+      "class_name": "rolled-in_scale",
+      "class_id": 4,
+      "bbox": [
+        36,
+        38,
+        164,
+        42
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 136,
+      "file_name": "data/synthetic/images/pitted_surface_0031.png",
+      "mask_name": "data/synthetic/masks/pitted_surface_0031_mask.png",
+      "class_name": "pitted_surface",
+      "class_id": 3,
+      "bbox": [
+        55,
+        28,
+        108,
+        69
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 68,
+      "file_name": "data/synthetic/images/inclusion_0033.png",
+      "mask_name": "data/synthetic/masks/inclusion_0033_mask.png",
+      "class_name": "inclusion",
+      "class_id": 1,
+      "bbox": [
+        99,
+        117,
+        137,
+        149
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 115,
+      "file_name": "data/synthetic/images/pitted_surface_0010.png",
+      "mask_name": "data/synthetic/masks/pitted_surface_0010_mask.png",
+      "class_name": "pitted_surface",
+      "class_id": 3,
+      "bbox": [
+        66,
+        128,
+        119,
+        184
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 168,
+      "file_name": "data/synthetic/images/rolled-in_scale_0028.png",
+      "mask_name": "data/synthetic/masks/rolled-in_scale_0028_mask.png",
+      "class_name": "rolled-in_scale",
+      "class_id": 4,
+      "bbox": [
+        31,
+        46,
+        129,
+        54
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 53,
+      "file_name": "data/synthetic/images/inclusion_0018.png",
+      "mask_name": "data/synthetic/masks/inclusion_0018_mask.png",
+      "class_name": "inclusion",
+      "class_id": 1,
+      "bbox": [
+        21,
+        75,
+        63,
+        89
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 146,
+      "file_name": "data/synthetic/images/rolled-in_scale_0006.png",
+      "mask_name": "data/synthetic/masks/rolled-in_scale_0006_mask.png",
+      "class_name": "rolled-in_scale",
+      "class_id": 4,
+      "bbox": [
+        21,
+        50,
+        129,
+        54
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 215,
+      "file_name": "data/synthetic/images/normal_0005.png",
+      "mask_name": "data/synthetic/masks/normal_0005_mask.png",
+      "class_name": "normal",
+      "class_id": 6,
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 0
+    },
+    {
+      "id": 41,
+      "file_name": "data/synthetic/images/inclusion_0006.png",
+      "mask_name": "data/synthetic/masks/inclusion_0006_mask.png",
+      "class_name": "inclusion",
+      "class_id": 1,
+      "bbox": [
+        76,
+        39,
+        100,
+        73
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 118,
+      "file_name": "data/synthetic/images/pitted_surface_0013.png",
+      "mask_name": "data/synthetic/masks/pitted_surface_0013_mask.png",
+      "class_name": "pitted_surface",
+      "class_id": 3,
+      "bbox": [
+        101,
+        80,
+        176,
+        175
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 151,
+      "file_name": "data/synthetic/images/rolled-in_scale_0011.png",
+      "mask_name": "data/synthetic/masks/rolled-in_scale_0011_mask.png",
+      "class_name": "rolled-in_scale",
+      "class_id": 4,
+      "bbox": [
+        21,
+        93,
+        114,
+        97
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 128,
+      "file_name": "data/synthetic/images/pitted_surface_0023.png",
+      "mask_name": "data/synthetic/masks/pitted_surface_0023_mask.png",
+      "class_name": "pitted_surface",
+      "class_id": 3,
+      "bbox": [
+        71,
+        83,
+        150,
+        149
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 178,
+      "file_name": "data/synthetic/images/scratches_0003.png",
+      "mask_name": "data/synthetic/masks/scratches_0003_mask.png",
+      "class_name": "scratches",
+      "class_id": 5,
+      "bbox": [
+        44,
+        146,
+        109,
+        177
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    }
+  ],
+  "val": [
+    {
+      "id": 96,
+      "file_name": "data/synthetic/images/patches_0026.png",
+      "mask_name": "data/synthetic/masks/patches_0026_mask.png",
+      "class_name": "patches",
+      "class_id": 2,
+      "bbox": [
+        51,
+        133,
+        83,
+        163
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 12,
+      "file_name": "data/synthetic/images/crazing_0012.png",
+      "mask_name": "data/synthetic/masks/crazing_0012_mask.png",
+      "class_name": "crazing",
+      "class_id": 0,
+      "bbox": [
+        97,
+        112,
+        168,
+        182
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 140,
+      "file_name": "data/synthetic/images/rolled-in_scale_0000.png",
+      "mask_name": "data/synthetic/masks/rolled-in_scale_0000_mask.png",
+      "class_name": "rolled-in_scale",
+      "class_id": 4,
+      "bbox": [
+        39,
+        88,
+        150,
+        94
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 64,
+      "file_name": "data/synthetic/images/inclusion_0029.png",
+      "mask_name": "data/synthetic/masks/inclusion_0029_mask.png",
+      "class_name": "inclusion",
+      "class_id": 1,
+      "bbox": [
+        141,
+        144,
+        169,
+        174
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 143,
+      "file_name": "data/synthetic/images/rolled-in_scale_0003.png",
+      "mask_name": "data/synthetic/masks/rolled-in_scale_0003_mask.png",
+      "class_name": "rolled-in_scale",
+      "class_id": 4,
+      "bbox": [
+        25,
+        108,
+        130,
+        114
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 231,
+      "file_name": "data/synthetic/images/normal_0021.png",
+      "mask_name": "data/synthetic/masks/normal_0021_mask.png",
+      "class_name": "normal",
+      "class_id": 6,
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 0
+    },
+    {
+      "id": 60,
+      "file_name": "data/synthetic/images/inclusion_0025.png",
+      "mask_name": "data/synthetic/masks/inclusion_0025_mask.png",
+      "class_name": "inclusion",
+      "class_id": 1,
+      "bbox": [
+        58,
+        148,
+        88,
+        164
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 37,
+      "file_name": "data/synthetic/images/inclusion_0002.png",
+      "mask_name": "data/synthetic/masks/inclusion_0002_mask.png",
+      "class_name": "inclusion",
+      "class_id": 1,
+      "bbox": [
+        41,
+        59,
+        61,
+        89
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 218,
+      "file_name": "data/synthetic/images/normal_0008.png",
+      "mask_name": "data/synthetic/masks/normal_0008_mask.png",
+      "class_name": "normal",
+      "class_id": 6,
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 0
+    },
+    {
+      "id": 224,
+      "file_name": "data/synthetic/images/normal_0014.png",
+      "mask_name": "data/synthetic/masks/normal_0014_mask.png",
+      "class_name": "normal",
+      "class_id": 6,
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 0
+    },
+    {
+      "id": 11,
+      "file_name": "data/synthetic/images/crazing_0011.png",
+      "mask_name": "data/synthetic/masks/crazing_0011_mask.png",
+      "class_name": "crazing",
+      "class_id": 0,
+      "bbox": [
+        0,
+        56,
+        99,
+        135
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 131,
+      "file_name": "data/synthetic/images/pitted_surface_0026.png",
+      "mask_name": "data/synthetic/masks/pitted_surface_0026_mask.png",
+      "class_name": "pitted_surface",
+      "class_id": 3,
+      "bbox": [
+        57,
+        57,
+        125,
+        133
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 165,
+      "file_name": "data/synthetic/images/rolled-in_scale_0025.png",
+      "mask_name": "data/synthetic/masks/rolled-in_scale_0025_mask.png",
+      "class_name": "rolled-in_scale",
+      "class_id": 4,
+      "bbox": [
+        35,
+        75,
+        182,
+        83
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 114,
+      "file_name": "data/synthetic/images/pitted_surface_0009.png",
+      "mask_name": "data/synthetic/masks/pitted_surface_0009_mask.png",
+      "class_name": "pitted_surface",
+      "class_id": 3,
+      "bbox": [
+        8,
+        89,
+        72,
+        154
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 92,
+      "file_name": "data/synthetic/images/patches_0022.png",
+      "mask_name": "data/synthetic/masks/patches_0022_mask.png",
+      "class_name": "patches",
+      "class_id": 2,
+      "bbox": [
+        59,
+        92,
+        95,
+        112
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 193,
+      "file_name": "data/synthetic/images/scratches_0018.png",
+      "mask_name": "data/synthetic/masks/scratches_0018_mask.png",
+      "class_name": "scratches",
+      "class_id": 5,
+      "bbox": [
+        93,
+        88,
+        131,
+        110
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 46,
+      "file_name": "data/synthetic/images/inclusion_0011.png",
+      "mask_name": "data/synthetic/masks/inclusion_0011_mask.png",
+      "class_name": "inclusion",
+      "class_id": 1,
+      "bbox": [
+        48,
+        63,
+        72,
+        97
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 21,
+      "file_name": "data/synthetic/images/crazing_0021.png",
+      "mask_name": "data/synthetic/masks/crazing_0021_mask.png",
+      "class_name": "crazing",
+      "class_id": 0,
+      "bbox": [
+        92,
+        0,
+        175,
+        103
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 33,
+      "file_name": "data/synthetic/images/crazing_0033.png",
+      "mask_name": "data/synthetic/masks/crazing_0033_mask.png",
+      "class_name": "crazing",
+      "class_id": 0,
+      "bbox": [
+        51,
+        110,
+        116,
+        199
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 186,
+      "file_name": "data/synthetic/images/scratches_0011.png",
+      "mask_name": "data/synthetic/masks/scratches_0011_mask.png",
+      "class_name": "scratches",
+      "class_id": 5,
+      "bbox": [
+        55,
+        115,
+        163,
+        147
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 87,
+      "file_name": "data/synthetic/images/patches_0017.png",
+      "mask_name": "data/synthetic/masks/patches_0017_mask.png",
+      "class_name": "patches",
+      "class_id": 2,
+      "bbox": [
+        59,
+        80,
+        87,
+        120
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 167,
+      "file_name": "data/synthetic/images/rolled-in_scale_0027.png",
+      "mask_name": "data/synthetic/masks/rolled-in_scale_0027_mask.png",
+      "class_name": "rolled-in_scale",
+      "class_id": 4,
+      "bbox": [
+        39,
+        111,
+        187,
+        117
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 225,
+      "file_name": "data/synthetic/images/normal_0015.png",
+      "mask_name": "data/synthetic/masks/normal_0015_mask.png",
+      "class_name": "normal",
+      "class_id": 6,
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 0
+    },
+    {
+      "id": 121,
+      "file_name": "data/synthetic/images/pitted_surface_0016.png",
+      "mask_name": "data/synthetic/masks/pitted_surface_0016_mask.png",
+      "class_name": "pitted_surface",
+      "class_id": 3,
+      "bbox": [
+        70,
+        39,
+        116,
+        103
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 70,
+      "file_name": "data/synthetic/images/patches_0000.png",
+      "mask_name": "data/synthetic/masks/patches_0000_mask.png",
+      "class_name": "patches",
+      "class_id": 2,
+      "bbox": [
+        44,
+        107,
+        72,
+        135
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 200,
+      "file_name": "data/synthetic/images/scratches_0025.png",
+      "mask_name": "data/synthetic/masks/scratches_0025_mask.png",
+      "class_name": "scratches",
+      "class_id": 5,
+      "bbox": [
+        60,
+        48,
+        134,
+        55
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 164,
+      "file_name": "data/synthetic/images/rolled-in_scale_0024.png",
+      "mask_name": "data/synthetic/masks/rolled-in_scale_0024_mask.png",
+      "class_name": "rolled-in_scale",
+      "class_id": 4,
+      "bbox": [
+        31,
+        54,
+        157,
+        62
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 126,
+      "file_name": "data/synthetic/images/pitted_surface_0021.png",
+      "mask_name": "data/synthetic/masks/pitted_surface_0021_mask.png",
+      "class_name": "pitted_surface",
+      "class_id": 3,
+      "bbox": [
+        112,
+        129,
+        182,
+        173
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 110,
+      "file_name": "data/synthetic/images/pitted_surface_0005.png",
+      "mask_name": "data/synthetic/masks/pitted_surface_0005_mask.png",
+      "class_name": "pitted_surface",
+      "class_id": 3,
+      "bbox": [
+        100,
+        111,
+        157,
+        154
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 14,
+      "file_name": "data/synthetic/images/crazing_0014.png",
+      "mask_name": "data/synthetic/masks/crazing_0014_mask.png",
+      "class_name": "crazing",
+      "class_id": 0,
+      "bbox": [
+        98,
+        32,
+        187,
+        117
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 242,
+      "file_name": "data/synthetic/images/normal_0032.png",
+      "mask_name": "data/synthetic/masks/normal_0032_mask.png",
+      "class_name": "normal",
+      "class_id": 6,
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 0
+    },
+    {
+      "id": 35,
+      "file_name": "data/synthetic/images/inclusion_0000.png",
+      "mask_name": "data/synthetic/masks/inclusion_0000_mask.png",
+      "class_name": "inclusion",
+      "class_id": 1,
+      "bbox": [
+        92,
+        54,
+        110,
+        84
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 209,
+      "file_name": "data/synthetic/images/scratches_0034.png",
+      "mask_name": "data/synthetic/masks/scratches_0034_mask.png",
+      "class_name": "scratches",
+      "class_id": 5,
+      "bbox": [
+        47,
+        88,
+        145,
+        99
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 191,
+      "file_name": "data/synthetic/images/scratches_0016.png",
+      "mask_name": "data/synthetic/masks/scratches_0016_mask.png",
+      "class_name": "scratches",
+      "class_id": 5,
+      "bbox": [
+        61,
+        171,
+        174,
+        187
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 75,
+      "file_name": "data/synthetic/images/patches_0005.png",
+      "mask_name": "data/synthetic/masks/patches_0005_mask.png",
+      "class_name": "patches",
+      "class_id": 2,
+      "bbox": [
+        114,
+        19,
+        152,
+        61
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    }
+  ],
+  "test": [
+    {
+      "id": 119,
+      "file_name": "data/synthetic/images/pitted_surface_0014.png",
+      "mask_name": "data/synthetic/masks/pitted_surface_0014_mask.png",
+      "class_name": "pitted_surface",
+      "class_id": 3,
+      "bbox": [
+        15,
+        21,
+        86,
+        87
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 236,
+      "file_name": "data/synthetic/images/normal_0026.png",
+      "mask_name": "data/synthetic/masks/normal_0026_mask.png",
+      "class_name": "normal",
+      "class_id": 6,
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 0
+    },
+    {
+      "id": 91,
+      "file_name": "data/synthetic/images/patches_0021.png",
+      "mask_name": "data/synthetic/masks/patches_0021_mask.png",
+      "class_name": "patches",
+      "class_id": 2,
+      "bbox": [
+        73,
+        99,
+        107,
+        121
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 127,
+      "file_name": "data/synthetic/images/pitted_surface_0022.png",
+      "mask_name": "data/synthetic/masks/pitted_surface_0022_mask.png",
+      "class_name": "pitted_surface",
+      "class_id": 3,
+      "bbox": [
+        74,
+        39,
+        143,
+        108
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 102,
+      "file_name": "data/synthetic/images/patches_0032.png",
+      "mask_name": "data/synthetic/masks/patches_0032_mask.png",
+      "class_name": "patches",
+      "class_id": 2,
+      "bbox": [
+        111,
+        137,
+        141,
+        165
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 50,
+      "file_name": "data/synthetic/images/inclusion_0015.png",
+      "mask_name": "data/synthetic/masks/inclusion_0015_mask.png",
+      "class_name": "inclusion",
+      "class_id": 1,
+      "bbox": [
+        47,
+        86,
+        89,
+        118
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 211,
+      "file_name": "data/synthetic/images/normal_0001.png",
+      "mask_name": "data/synthetic/masks/normal_0001_mask.png",
+      "class_name": "normal",
+      "class_id": 6,
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 0
+    },
+    {
+      "id": 172,
+      "file_name": "data/synthetic/images/rolled-in_scale_0032.png",
+      "mask_name": "data/synthetic/masks/rolled-in_scale_0032_mask.png",
+      "class_name": "rolled-in_scale",
+      "class_id": 4,
+      "bbox": [
+        30,
+        107,
+        116,
+        113
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 13,
+      "file_name": "data/synthetic/images/crazing_0013.png",
+      "mask_name": "data/synthetic/masks/crazing_0013_mask.png",
+      "class_name": "crazing",
+      "class_id": 0,
+      "bbox": [
+        7,
+        139,
+        114,
+        200
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 51,
+      "file_name": "data/synthetic/images/inclusion_0016.png",
+      "mask_name": "data/synthetic/masks/inclusion_0016_mask.png",
+      "class_name": "inclusion",
+      "class_id": 1,
+      "bbox": [
+        102,
+        72,
+        120,
+        98
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 58,
+      "file_name": "data/synthetic/images/inclusion_0023.png",
+      "mask_name": "data/synthetic/masks/inclusion_0023_mask.png",
+      "class_name": "inclusion",
+      "class_id": 1,
+      "bbox": [
+        121,
+        145,
+        137,
+        163
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 204,
+      "file_name": "data/synthetic/images/scratches_0029.png",
+      "mask_name": "data/synthetic/masks/scratches_0029_mask.png",
+      "class_name": "scratches",
+      "class_id": 5,
+      "bbox": [
+        21,
+        58,
+        108,
+        64
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 122,
+      "file_name": "data/synthetic/images/pitted_surface_0017.png",
+      "mask_name": "data/synthetic/masks/pitted_surface_0017_mask.png",
+      "class_name": "pitted_surface",
+      "class_id": 3,
+      "bbox": [
+        127,
+        118,
+        188,
+        164
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 99,
+      "file_name": "data/synthetic/images/patches_0029.png",
+      "mask_name": "data/synthetic/masks/patches_0029_mask.png",
+      "class_name": "patches",
+      "class_id": 2,
+      "bbox": [
+        91,
+        71,
+        117,
+        101
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 205,
+      "file_name": "data/synthetic/images/scratches_0030.png",
+      "mask_name": "data/synthetic/masks/scratches_0030_mask.png",
+      "class_name": "scratches",
+      "class_id": 5,
+      "bbox": [
+        56,
+        117,
+        172,
+        161
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 174,
+      "file_name": "data/synthetic/images/rolled-in_scale_0034.png",
+      "mask_name": "data/synthetic/masks/rolled-in_scale_0034_mask.png",
+      "class_name": "rolled-in_scale",
+      "class_id": 4,
+      "bbox": [
+        38,
+        109,
+        149,
+        113
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 206,
+      "file_name": "data/synthetic/images/scratches_0031.png",
+      "mask_name": "data/synthetic/masks/scratches_0031_mask.png",
+      "class_name": "scratches",
+      "class_id": 5,
+      "bbox": [
+        68,
+        102,
+        164,
+        158
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 144,
+      "file_name": "data/synthetic/images/rolled-in_scale_0004.png",
+      "mask_name": "data/synthetic/masks/rolled-in_scale_0004_mask.png",
+      "class_name": "rolled-in_scale",
+      "class_id": 4,
+      "bbox": [
+        20,
+        31,
+        130,
+        39
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 80,
+      "file_name": "data/synthetic/images/patches_0010.png",
+      "mask_name": "data/synthetic/masks/patches_0010_mask.png",
+      "class_name": "patches",
+      "class_id": 2,
+      "bbox": [
+        91,
+        128,
+        143,
+        154
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 4,
+      "file_name": "data/synthetic/images/crazing_0004.png",
+      "mask_name": "data/synthetic/masks/crazing_0004_mask.png",
+      "class_name": "crazing",
+      "class_id": 0,
+      "bbox": [
+        132,
+        35,
+        200,
+        102
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 32,
+      "file_name": "data/synthetic/images/crazing_0032.png",
+      "mask_name": "data/synthetic/masks/crazing_0032_mask.png",
+      "class_name": "crazing",
+      "class_id": 0,
+      "bbox": [
+        15,
+        0,
+        73,
+        81
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 142,
+      "file_name": "data/synthetic/images/rolled-in_scale_0002.png",
+      "mask_name": "data/synthetic/masks/rolled-in_scale_0002_mask.png",
+      "class_name": "rolled-in_scale",
+      "class_id": 4,
+      "bbox": [
+        25,
+        99,
+        156,
+        107
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 2,
+      "file_name": "data/synthetic/images/crazing_0002.png",
+      "mask_name": "data/synthetic/masks/crazing_0002_mask.png",
+      "class_name": "crazing",
+      "class_id": 0,
+      "bbox": [
+        16,
+        37,
+        122,
+        90
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 1,
+      "file_name": "data/synthetic/images/crazing_0001.png",
+      "mask_name": "data/synthetic/masks/crazing_0001_mask.png",
+      "class_name": "crazing",
+      "class_id": 0,
+      "bbox": [
+        38,
+        44,
+        112,
+        155
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 101,
+      "file_name": "data/synthetic/images/patches_0031.png",
+      "mask_name": "data/synthetic/masks/patches_0031_mask.png",
+      "class_name": "patches",
+      "class_id": 2,
+      "bbox": [
+        27,
+        45,
+        71,
+        93
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 39,
+      "file_name": "data/synthetic/images/inclusion_0004.png",
+      "mask_name": "data/synthetic/masks/inclusion_0004_mask.png",
+      "class_name": "inclusion",
+      "class_id": 1,
+      "bbox": [
+        138,
+        130,
+        168,
+        144
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 157,
+      "file_name": "data/synthetic/images/rolled-in_scale_0017.png",
+      "mask_name": "data/synthetic/masks/rolled-in_scale_0017_mask.png",
+      "class_name": "rolled-in_scale",
+      "class_id": 4,
+      "bbox": [
+        31,
+        112,
+        159,
+        118
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 226,
+      "file_name": "data/synthetic/images/normal_0016.png",
+      "mask_name": "data/synthetic/masks/normal_0016_mask.png",
+      "class_name": "normal",
+      "class_id": 6,
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 0
+    },
+    {
+      "id": 106,
+      "file_name": "data/synthetic/images/pitted_surface_0001.png",
+      "mask_name": "data/synthetic/masks/pitted_surface_0001_mask.png",
+      "class_name": "pitted_surface",
+      "class_id": 3,
+      "bbox": [
+        14,
+        4,
+        93,
+        96
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 152,
+      "file_name": "data/synthetic/images/rolled-in_scale_0012.png",
+      "mask_name": "data/synthetic/masks/rolled-in_scale_0012_mask.png",
+      "class_name": "rolled-in_scale",
+      "class_id": 4,
+      "bbox": [
+        15,
+        103,
+        129,
+        111
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 237,
+      "file_name": "data/synthetic/images/normal_0027.png",
+      "mask_name": "data/synthetic/masks/normal_0027_mask.png",
+      "class_name": "normal",
+      "class_id": 6,
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 0
+    },
+    {
+      "id": 44,
+      "file_name": "data/synthetic/images/inclusion_0009.png",
+      "mask_name": "data/synthetic/masks/inclusion_0009_mask.png",
+      "class_name": "inclusion",
+      "class_id": 1,
+      "bbox": [
+        33,
+        108,
+        59,
+        134
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 190,
+      "file_name": "data/synthetic/images/scratches_0015.png",
+      "mask_name": "data/synthetic/masks/scratches_0015_mask.png",
+      "class_name": "scratches",
+      "class_id": 5,
+      "bbox": [
+        47,
+        98,
+        136,
+        166
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 8,
+      "file_name": "data/synthetic/images/crazing_0008.png",
+      "mask_name": "data/synthetic/masks/crazing_0008_mask.png",
+      "class_name": "crazing",
+      "class_id": 0,
+      "bbox": [
+        79,
+        91,
+        170,
+        166
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 90,
+      "file_name": "data/synthetic/images/patches_0020.png",
+      "mask_name": "data/synthetic/masks/patches_0020_mask.png",
+      "class_name": "patches",
+      "class_id": 2,
+      "bbox": [
+        106,
+        121,
+        146,
+        143
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 188,
+      "file_name": "data/synthetic/images/scratches_0013.png",
+      "mask_name": "data/synthetic/masks/scratches_0013_mask.png",
+      "class_name": "scratches",
+      "class_id": 5,
+      "bbox": [
+        75,
+        156,
+        135,
+        172
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 66,
+      "file_name": "data/synthetic/images/inclusion_0031.png",
+      "mask_name": "data/synthetic/masks/inclusion_0031_mask.png",
+      "class_name": "inclusion",
+      "class_id": 1,
+      "bbox": [
+        105,
+        112,
+        121,
+        144
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 134,
+      "file_name": "data/synthetic/images/pitted_surface_0029.png",
+      "mask_name": "data/synthetic/masks/pitted_surface_0029_mask.png",
+      "class_name": "pitted_surface",
+      "class_id": 3,
+      "bbox": [
+        12,
+        85,
+        75,
+        126
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 185,
+      "file_name": "data/synthetic/images/scratches_0010.png",
+      "mask_name": "data/synthetic/masks/scratches_0010_mask.png",
+      "class_name": "scratches",
+      "class_id": 5,
+      "bbox": [
+        87,
+        148,
+        128,
+        154
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 117,
+      "file_name": "data/synthetic/images/pitted_surface_0012.png",
+      "mask_name": "data/synthetic/masks/pitted_surface_0012_mask.png",
+      "class_name": "pitted_surface",
+      "class_id": 3,
+      "bbox": [
+        74,
+        51,
+        123,
+        98
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 1
+    },
+    {
+      "id": 230,
+      "file_name": "data/synthetic/images/normal_0020.png",
+      "mask_name": "data/synthetic/masks/normal_0020_mask.png",
+      "class_name": "normal",
+      "class_id": 6,
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 0
+    },
+    {
+      "id": 217,
+      "file_name": "data/synthetic/images/normal_0007.png",
+      "mask_name": "data/synthetic/masks/normal_0007_mask.png",
+      "class_name": "normal",
+      "class_id": 6,
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "width": 200,
+      "height": 200,
+      "is_defect": 0
+    }
+  ]
+}

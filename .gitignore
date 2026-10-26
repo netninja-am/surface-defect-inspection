@@ -1,0 +1,97 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs and databases
+*.log
+*.sqlite3
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==============================================================================
+# Project-specific: Keep large datasets & model checkpoints out of repository
+# ==============================================================================
+
+# Datasets (raw & processed images, archives, synthetic generated batches)
+data/raw/
+data/processed/
+data/synthetic/
+data/manifest.json
+data/cache/
+data/NEU-DET/
+data/neu_surface_defect/
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+
+# Model checkpoints & weights
+weights/*.pt
+weights/*.pth
+weights/*.onnx
+weights/*.ckpt
+weights/*.safetensors
+weights/*.bin
+weights/*.h5
+weights/*.pkl
+
+# Exclude generated heavy prediction dumps while keeping results structure
+results/runs/
+results/checkpoints/
+
+# Retain directory structure with .gitkeep
+!.gitkeep
+!data/.gitkeep
+!weights/.gitkeep
+!results/.gitkeep
+!results/metrics/.gitkeep
+!results/plots/.gitkeep
+!results/failure_cases/.gitkeep
+
+# Streamlit secrets
+.streamlit/secrets.toml
