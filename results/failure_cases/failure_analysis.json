@@ -1,0 +1,23 @@
+[
+  {
+    "image_file": "results/failure_cases/failure_true_inclusion_pred_patches.png",
+    "ground_truth": "inclusion",
+    "predicted": "patches",
+    "root_cause_analysis": "Subtle contrast boundary between inclusion and patches due to localized lighting gradient and fine micro-texture overlap.",
+    "remediation": "Incorporate local contrast normalization (CLAHE) and multi-scale attention heads."
+  },
+  {
+    "image_file": "results/failure_cases/failure_true_inclusion_pred_patches.png",
+    "ground_truth": "inclusion",
+    "predicted": "patches",
+    "root_cause_analysis": "Subtle contrast boundary between inclusion and patches due to localized lighting gradient and fine micro-texture overlap.",
+    "remediation": "Incorporate local contrast normalization (CLAHE) and multi-scale attention heads."
+  },
+  {
+    "image_file": "results/failure_cases/failure_true_inclusion_pred_patches.png",
+    "ground_truth": "inclusion",
+    "predicted": "patches",
+    "root_cause_analysis": "Subtle contrast boundary between inclusion and patches due to localized lighting gradient and fine micro-texture overlap.",
+    "remediation": "Incorporate local contrast normalization (CLAHE) and multi-scale attention heads."
+  }
+]

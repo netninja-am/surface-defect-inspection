@@ -1,0 +1,21 @@
+# Surface Defect U-Net Segmentation Configuration
+model:
+  name: "DefectUNet"
+  in_channels: 3
+  out_channels: 1
+
+loss:
+  bce_weight: 0.4
+  dice_weight: 0.6
+  smooth: 1.0
+
+training:
+  epochs: 15
+  batch_size: 8
+  lr: 0.001
+  weight_decay: 0.0001
+  threshold: 0.5
+
+data:
+  img_size: [200, 200]
+  splits_path: "data/splits.json"
