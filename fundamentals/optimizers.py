@@ -130,3 +130,4 @@ class Adam(Optimizer):
 
             # Parameter update
             p -= self.lr * m_hat / (np.sqrt(v_hat) + self.eps)
+

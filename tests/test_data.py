@@ -43,3 +43,4 @@ def test_dataloaders_classification_batch_shape():
     assert labels.shape == (4,)
     assert 0 <= labels.min().item()
     assert labels.max().item() < len(CLASSES)
+

@@ -78,3 +78,4 @@ def test_defect_detector_forward():
     assert conf.shape == (2, 12, 12)
     assert cls_logits.shape == (2, 12, 12, 7)
     assert boxes.shape == (2, 12, 12, 4)
+

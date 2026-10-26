@@ -129,3 +129,4 @@ class VAELoss(nn.Module):
 
         total_loss = recon_loss + self.beta * kl_loss
         return total_loss, recon_loss, kl_loss
+

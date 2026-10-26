@@ -13,3 +13,4 @@ __all__ = [
     "CLASS_TO_IDX",
     "IDX_TO_CLASS",
 ]
+

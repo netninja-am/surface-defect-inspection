@@ -168,9 +168,14 @@ class SurfaceDefectDetectionDataset(Dataset):
         return img_tensor, target
 
 
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+
+
 def load_split_records(splits_path: str = "data/splits.json") -> Dict[str, List[Dict]]:
     """Loads pre-generated train/val/test splits."""
     p = Path(splits_path)
+    if not p.exists():
+        p = PROJECT_ROOT / splits_path
     if not p.exists():
         raise FileNotFoundError(f"Splits file not found at {splits_path}. Run data/prepare_data.py first!")
     with open(p, "r") as f:
@@ -225,3 +230,4 @@ def get_dataloaders(
             raise ValueError(f"Unknown task: {task}. Must be 'classification', 'segmentation', or 'detection'.")
 
     return loaders
+

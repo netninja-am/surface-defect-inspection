@@ -195,3 +195,4 @@ class InspectionReportTransformer(nn.Module):
         action_logits = self.fc_action(cls_rep)
 
         return severity_logits, action_logits, cls_rep
+

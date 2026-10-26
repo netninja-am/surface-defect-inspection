@@ -42,3 +42,4 @@ def test_vae_anomaly_map():
     assert anomaly_map.shape == (1, 1, 200, 200)
     assert isinstance(score, float)
     assert score >= 0.0
+

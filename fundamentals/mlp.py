@@ -146,3 +146,4 @@ class MLP:
             return float(np.mean(pred_labels == target_labels))
         bin_preds = (preds >= 0.5).astype(int).squeeze()
         return float(np.mean(bin_preds == targets.squeeze()))
+

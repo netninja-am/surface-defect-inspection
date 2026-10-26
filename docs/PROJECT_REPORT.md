@@ -108,3 +108,4 @@ The web application provides an intuitive five-tab diagnostic platform:
 
 ## 8. Conclusion & Reproducibility
 The system achieves robust classification ($>82\%$ validation accuracy), sharp segmentation boundary extraction, and verified mathematical backpropagation precision ($<10^{-8}$). The modular repository design ensures complete reproducibility with automated dataset synthesis and documented real-world NEU-DET download pipelines.
+

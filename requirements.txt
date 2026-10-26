@@ -25,3 +25,4 @@ streamlit>=1.30.0
 
 # Testing & Quality
 pytest>=7.4.0
+

@@ -5,3 +5,4 @@ Generative Modeling Package: Variational Autoencoder (VAE) for defect reconstruc
 from generative.model import DefectVAE, VAELoss
 
 __all__ = ["DefectVAE", "VAELoss"]
+

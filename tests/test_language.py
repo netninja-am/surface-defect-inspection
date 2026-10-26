@@ -70,3 +70,4 @@ def test_inspection_report_transformer_forward():
     assert pred_sev.shape == (1, 4)
     assert pred_act.shape == (1, 4)
     assert cls_rep.shape == (1, 32)
+

@@ -167,3 +167,4 @@ Full academic capstone documentation is available in the `docs/` folder:
 - Git initialized from the beginning.
 - Large binary datasets (`data/raw/`, `data/synthetic/`) and heavy model weights (`weights/*.pt`) are excluded from Git commits via `.gitignore`.
 - Deterministic splits (`data/splits.json`), lightweight vocabulary (`weights/vocab.json`), and metrics summaries (`results/metrics/`) are tracked for full reproducibility.
+

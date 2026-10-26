@@ -5,8 +5,14 @@ metrics, and failure case analyses in results/.
 """
 
 import os
+import sys
 import json
 from pathlib import Path
+
+# Ensure project root is in sys.path
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+if str(PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(PROJECT_ROOT))
 import numpy as np
 import matplotlib
 matplotlib.use("Agg")  # Non-interactive backend
@@ -206,3 +212,4 @@ def generate_plots_and_metrics():
 
 if __name__ == "__main__":
     generate_plots_and_metrics()
+

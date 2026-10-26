@@ -100,3 +100,4 @@ class CategoricalCrossEntropyLoss(Loss):
     def backward(self) -> np.ndarray:
         n = self.probs.shape[0]
         return -(self.y_one_hot / self.probs) / n
+

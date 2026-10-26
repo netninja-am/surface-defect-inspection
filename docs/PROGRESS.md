@@ -34,3 +34,4 @@
 - **Image Processing:** Pillow 11.1.0, Matplotlib 3.10.1
 - **Configuration Management:** PyYAML 6.0.3
 - **Version Control:** Git 2.54.0
+

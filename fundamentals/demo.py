@@ -6,6 +6,13 @@ Demo script for the fundamentals module:
 """
 
 import sys
+from pathlib import Path
+
+# Ensure project root is in sys.path
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+if str(PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(PROJECT_ROOT))
+
 import numpy as np
 
 from fundamentals.activations import ReLU, Softmax
@@ -135,3 +142,4 @@ def run_optimizer_benchmark():
 if __name__ == "__main__":
     run_gradient_verification()
     run_optimizer_benchmark()
+

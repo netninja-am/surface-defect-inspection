@@ -49,3 +49,4 @@
   1. **Defect Severity:** Negligible (0), Minor (1), Major (2), Critical (3).
   2. **Quality Action:** Pass (0), Re-Inspect (1), Rework (2), Scrap (3).
 - **Intended Use:** Parsing NDT technician logs, ultrasonic comments, and shift operator reports into automated ERP/MES quality decisions.
+

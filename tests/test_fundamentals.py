@@ -126,3 +126,4 @@ def test_mlp_fit_convergence():
     assert history["train_loss"][-1] < history["train_loss"][0]
     preds = mlp.predict(X)
     assert preds.shape == (60,)
+

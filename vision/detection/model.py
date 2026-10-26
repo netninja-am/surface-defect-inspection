@@ -181,3 +181,4 @@ class DetectionLoss(nn.Module):
 
         total_loss = self.lambda_conf * conf_loss + self.lambda_box * box_loss + self.lambda_cls * cls_loss
         return total_loss
+

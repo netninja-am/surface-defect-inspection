@@ -3,8 +3,15 @@ Surface Defect Inspection & Quality Assurance Studio.
 Interactive Streamlit Interface covering Fundamentals, Vision, Generative VAE, and Transformer NLP.
 """
 
+import sys
 import json
 from pathlib import Path
+
+# Ensure project root directory is in sys.path regardless of execution working directory
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+if str(PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(PROJECT_ROOT))
+
 import numpy as np
 import matplotlib.pyplot as plt
 from PIL import Image
@@ -44,19 +51,19 @@ DEVICE = "cuda" if torch.cuda.is_available() else "cpu"
 def load_vision_models():
     """Loads trained or initialized vision models."""
     classifier = DefectClassifier(num_classes=len(CLASSES)).to(DEVICE)
-    cls_weights = Path("weights/classifier_best.pt")
+    cls_weights = PROJECT_ROOT / "weights" / "classifier_best.pt"
     if cls_weights.exists():
         classifier.load_state_dict(torch.load(cls_weights, map_location=DEVICE, weights_only=True))
     classifier.eval()
 
     segmenter = DefectUNet(in_channels=3, out_channels=1).to(DEVICE)
-    seg_weights = Path("weights/segmenter_best.pt")
+    seg_weights = PROJECT_ROOT / "weights" / "segmenter_best.pt"
     if seg_weights.exists():
         segmenter.load_state_dict(torch.load(seg_weights, map_location=DEVICE, weights_only=True))
     segmenter.eval()
 
     detector = DefectDetector(num_classes=len(CLASSES), grid_size=12).to(DEVICE)
-    det_weights = Path("weights/detector_best.pt")
+    det_weights = PROJECT_ROOT / "weights" / "detector_best.pt"
     if det_weights.exists():
         detector.load_state_dict(torch.load(det_weights, map_location=DEVICE, weights_only=True))
     detector.eval()
@@ -68,7 +75,7 @@ def load_vision_models():
 def load_generative_model():
     """Loads trained or initialized VAE model."""
     vae = DefectVAE(in_channels=3, latent_dim=64, img_size=200).to(DEVICE)
-    vae_weights = Path("weights/vae_best.pt")
+    vae_weights = PROJECT_ROOT / "weights" / "vae_best.pt"
     if vae_weights.exists():
         vae.load_state_dict(torch.load(vae_weights, map_location=DEVICE, weights_only=True))
     vae.eval()
@@ -78,7 +85,7 @@ def load_generative_model():
 @st.cache_resource
 def load_language_model():
     """Loads trained transformer report encoder."""
-    vocab_path = Path("weights/vocab.json")
+    vocab_path = PROJECT_ROOT / "weights" / "vocab.json"
     if vocab_path.exists():
         with open(vocab_path, "r") as f:
             vocab = json.load(f)
@@ -96,7 +103,7 @@ def load_language_model():
         max_len=32,
     ).to(DEVICE)
 
-    weights_path = Path("weights/transformer_best.pt")
+    weights_path = PROJECT_ROOT / "weights" / "transformer_best.pt"
     if weights_path.exists():
         transformer.load_state_dict(torch.load(weights_path, map_location=DEVICE, weights_only=True))
     transformer.eval()
@@ -293,7 +300,8 @@ elif module_choice == "Vision Inspection Studio":
     cls_model, seg_model, det_model = load_vision_models()
 
     # Image source
-    sample_files = list(Path("data/synthetic/images").glob("*.png")) if Path("data/synthetic/images").exists() else []
+    synth_img_dir = PROJECT_ROOT / "data" / "synthetic" / "images"
+    sample_files = list(synth_img_dir.glob("*.png")) if synth_img_dir.exists() else []
 
     col_src, col_disp = st.columns([1, 2])
 
@@ -442,7 +450,8 @@ elif module_choice == "Generative VAE Anomaly":
     tabs = st.tabs(["Anomaly Residual Inspection", "Latent Space Surface Generator"])
 
     with tabs[0]:
-        sample_files = list(Path("data/synthetic/images").glob("*.png")) if Path("data/synthetic/images").exists() else []
+        synth_img_dir = PROJECT_ROOT / "data" / "synthetic" / "images"
+        sample_files = list(synth_img_dir.glob("*.png")) if synth_img_dir.exists() else []
         if sample_files:
             file_choice = st.selectbox("Inspect Surface Sample", sample_files, format_func=lambda x: x.name, key="vae_choice")
             pil_img = Image.open(file_choice).convert("RGB")
@@ -564,3 +573,4 @@ elif module_choice == "Transformer Report NLP":
             ax.grid(True, linestyle="--", alpha=0.5)
             st.pyplot(fig)
             plt.close()
+

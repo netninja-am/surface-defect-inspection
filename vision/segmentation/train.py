@@ -2,9 +2,16 @@
 Training and evaluation pipeline for Surface Defect Segmentation (U-Net).
 """
 
+import sys
 import json
 import argparse
 from pathlib import Path
+
+# Ensure project root is in sys.path
+PROJECT_ROOT = Path(__file__).resolve().parent.parent.parent
+if str(PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(PROJECT_ROOT))
+
 from typing import Dict
 
 import torch
@@ -144,3 +151,4 @@ if __name__ == "__main__":
     args = parser.parse_args()
 
     train_segmenter(epochs=args.epochs, batch_size=args.batch_size, lr=args.lr)
+

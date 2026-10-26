@@ -15,3 +15,4 @@ training:
 data:
   img_size: [200, 200]
   splits_path: "data/splits.json"
+
